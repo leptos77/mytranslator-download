@@ -1,6 +1,6 @@
 # 쉽게번역 내려받기
 
-영어를 복사하거나 캡처한 뒤 메뉴 막대(윈도우는 작업 표시줄) 아이콘을 누르면, 문장은 번역하고 단어는 사전 카드로 보여 주는 앱이다. 소개: https://mytranslator.ilsoft.net
+영어를 복사하거나 캡처한 뒤 메뉴 막대(윈도우는 작업 표시줄) 아이콘을 누르면, 문장은 번역하고 단어는 사전 카드로 보여 주는 앱이다. 소개: https://mytranslator.thallab.com
 
 설치 파일은 [Releases](https://github.com/leptos77/mytranslator-download/releases)에만 있다. 이 저장소에는 코드가 없다.
 
